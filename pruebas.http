@@ -1,0 +1,26 @@
+### 1. GET todos (con JOIN)
+GET http://localhost:3000/productos
+
+### 2. GET uno
+GET http://localhost:3000/productos/1
+
+### 3. POST crear
+POST http://localhost:3000/productos
+Content-Type: application/json
+
+{"nombre":"Refresco","precio":18.5,"categoria_id":1}
+
+### 4. PUT actualizar
+PUT http://localhost:3000/productos/3
+Content-Type: application/json
+
+{"nombre":"Refresco 600ml","precio":20,"categoria_id":1}
+
+### 5. DELETE borrar
+DELETE http://localhost:3000/productos/3
+
+### 6. POST con categoría inexistente (validación)
+POST http://localhost:3000/productos
+Content-Type: application/json
+
+{"nombre":"X","precio":10,"categoria_id":99}
